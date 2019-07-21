@@ -10,9 +10,9 @@
 | 회원가입 API     | /join     | 07.16    | 2h (2시간)   | 07.16    | 2h       | [보기](https://github.com/jungeunlee95/shopping-mall/wiki/회원가입)                                                             |
 | 아이디 중복 검사 | /checkId  | 07.16    | 1h (1시간)   | 07.16    | 1h       |  [보기](https://github.com/jungeunlee95/shopping-mall/wiki/아이디중복검사)                                                            |
 | 아이디 찾기      | /findId   | 07.16    | 1h (1시간)   | 07.16    | 1h       |   [보기](https://github.com/jungeunlee95/shopping-mall/wiki/아이디찾기)                                                                          |
-| 회원리스트       | /userList | 07.16    | 1h (1시간)   | 07.16    | 30m      |                                                              |
-| 회원정보수정     | /modify   | 07.17    | 1h (1시간)   | 07.17    | 2h       | 오류해결                                                     |
-| 회원삭제(탈퇴)   | /delete   | 07.17    | 1h (1시간)   | 07.17    | 30h      |                                                              |
+| 회원리스트       | /userList | 07.16    | 1h (1시간)   | 07.16    | 30m      |  ->관리자로 옮기기                                                            |
+| 회원정보수정     | /modify   | 07.17    | 1h (1시간)   | 07.17    | 2h       | [보기](https://github.com/jungeunlee95/shopping-mall/wiki/회원정보수정)                                                                        |
+| 회원삭제(탈퇴)   | /delete   | 07.17    | 1h (1시간)   | 07.17    | 30h      |  ->관리자로 옮기기                                                            |
 
 <br>
 
