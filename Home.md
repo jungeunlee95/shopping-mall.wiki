@@ -6,7 +6,7 @@
 
 | API목록          | url       | 예상일정 | 예상소요시간 | 개발일정 | 개발시간 | 작업결과서                                                   |
 | ---------------- | --------- | -------- | ------------ | -------- | -------- | ------------------------------------------------------------ |
-| 로그인 API       | /login    | 07.16    | 1h (1시간)   | 07.16    | 1h       | [보기]([https://github.com/jungeunlee95/shopping-mall/wiki/%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D](https://github.com/jungeunlee95/shopping-mall/wiki/로그인)) |
+| 로그인 API       | /login    | 07.16    | 1h (1시간)   | 07.16    | 1h       | [보기](https://github.com/jungeunlee95/shopping-mall/wiki/로그인) |
 | 회원가입 API     | /join     | 07.16    | 2h (2시간)   | 07.16    | 2h       |                                                              |
 | 아이디 중복 검사 | /checkId  | 07.16    | 1h (1시간)   | 07.16    | 1h       |                                                              |
 | 아이디 찾기      | /findId   | 07.16    | 1h (1시간)   | 07.16    | 1h       |                                                              |
@@ -34,7 +34,7 @@
 
 | API목록             | url        | 예상일정 | 예상소요시간 | 개발일정 | 개발시간 | 작업결과서                                                   |
 | ------------------- | ---------- | -------- | ------------ | -------- | -------- | ------------------------------------------------------------ |
-| 상품등록            | /add       | 07.19    | 2h           | 07.19    | 4h       | [보기]([https://github.com/jungeunlee95/shopping-mall/wiki/%EC%83%81%ED%92%88%EB%93%B1%EB%A1%9D](https://github.com/jungeunlee95/shopping-mall/wiki/상품등록)) |
+| 상품등록            | /add       | 07.19    | 2h           | 07.19    | 4h       | [보기](https://github.com/jungeunlee95/shopping-mall/wiki/상품등록) |
 | 상품 상위 옵션 등록 | /addOption | 07.19    | 1h           | 07.19    | 2h       |                                                              |
 |                     |            |          |              |          |          |                                                              |
 |                     |            |          |              |          |          |                                                              |
